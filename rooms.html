@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rooms & Suites - Luxury Haven Hotel</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <h1>Luxury Haven</h1>
+            </div>
+            <nav>
+                <div class="menu-icon">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="rooms.html" class="active">Rooms & Suites</a></li>
+                    <li><a href="amenities.html">Amenities</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="booking.html" class="booking-btn">Book Now</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-banner" style="background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://avatars.mds.yandex.net/i?id=55b11f53a025e3f9f9147f5cc349babc888ebead-10618387-images-thumbs&n=13') no-repeat center center / cover;">
+        <div class="banner-content">
+            <h1>Rooms & Suites</h1>
+            <p>Discover our luxurious accommodations designed for your comfort</p>
+        </div>
+    </section>
+
+    <section class="rooms-intro">
+        <div class="container">
+            <p class="intro-text">At Luxury Haven, we offer a variety of elegantly appointed rooms and suites to suit every need. From cozy standard rooms to lavish presidential suites, each accommodation is designed with your comfort in mind and features premium amenities to enhance your stay.</p>
+        </div>
+    </section>
+
+    <section class="room-categories">
+        <div class="container">
+            <div class="room-type" id="standard">
+                <div class="room-details">
+                    <h2>Standard Rooms</h2>
+                    <p>Our Standard Rooms offer comfort and convenience in a cozy setting. Perfect for business travelers or short stays, these rooms feature all essential amenities for a pleasant experience.</p>
+                    <ul class="amenities-list">
+                        <li><i class="fas fa-bed"></i> Queen-sized bed</li>
+                        <li><i class="fas fa-wifi"></i> High-speed WiFi</li>
+                        <li><i class="fas fa-tv"></i> 42" Smart TV</li>
+                        <li><i class="fas fa-coffee"></i> Coffee maker</li>
+                        <li><i class="fas fa-bath"></i> En-suite bathroom</li>
+                    </ul>
+                    <div class="room-specs">
+                        <span><i class="fas fa-ruler-combined"></i> 30 m²</span>
+                        <span><i class="fas fa-user"></i> 2 Guests</span>
+                        <span><i class="fas fa-mountain"></i> City view</span>
+                    </div>
+                    <p class="price">From $149/night</p>
+                    <a href="booking.html?room=standard" class="cta-button">Book This Room</a>
+                </div>
+                <div class="room-gallery">
+                    <div class="main-image">
+                        <img src="https://avatars.mds.yandex.net/i?id=b9faae86c86aae59c9cdb98c36f33209d4d20c0a-9842590-images-thumbs&n=13" alt="Standard Room">
+                    </div>
+                    <div class="thumbnail-images">
+                        <img src="/placeholder.svg?height=100&width=150" alt="Standard Room Bathroom" class="thumbnail">
+                        <img src="/placeholder.svg?height=100&width=150" alt="Standard Room Desk" class="thumbnail">
+                        <img src="/placeholder.svg?height=100&width=150" alt="Standard Room View" class="thumbnail">
+                    </div>
+                </div>
+            </div>
+
+            <div class="room-type" id="deluxe">
+                <div class="room-gallery">
+                    <div class="main-image">
+                        <img src="https://avatars.mds.yandex.net/i?id=b9faae86c86aae59c9cdb98c36f33209d4d20c0a-9842590-images-thumbs&n=13" alt="Deluxe Room">
+                    </div>
+                    <div class="thumbnail-images">
+                        <img src="/placeholder.svg?height=100&width=150" alt="Deluxe Room Bathroom" class="thumbnail">
+                        <img src="/placeholder.svg?height=100&width=150" alt="Deluxe Room Seating Area" class="thumbnail">
+                        <img src="/placeholder.svg?height=100&width=150" alt="Deluxe Room View" class="thumbnail">
+                    </div>
+                </div>
+                <div class="room-details">
+                    <h2>Deluxe Rooms</h2>
+                    <p>Our spacious Deluxe Rooms offer enhanced comfort with premium furnishings and additional amenities. Enjoy the extra space and upgraded features for a truly relaxing stay.</p>
+                    <ul class="amenities-list">
+                        <li><i class="fas fa-bed"></i> King-sized bed</li>
+                        <li><i class="fas fa-wifi"></i> High-speed WiFi</li>
+                        <li><i class="fas fa-tv"></i> 50" Smart TV</li>
+                        <li><i class="fas fa-coffee"></i> Premium coffee machine</li>
+                        <li><i class="fas fa-bath"></i> Luxury bathroom with tub</li>
+                        <li><i class="fas fa-couch"></i> Seating area</li>
+                    </ul>
+                    <div class="room-specs">
+                        <span><i class="fas fa-ruler-combined"></i> 45 m²</span>
+                        <span><i class="fas fa-user"></i> 2 Guests</span>
+                        <span><i class="fas fa-mountain"></i> City or garden view</span>
+                    </div>
+                    <p class="price">From $199/night</p>
+                    <a href="booking.html?room=deluxe" class="cta-button">Book This Room</a>
+                </div>
+            </div>
+
+            <div class="room-type" id="executive">
+                <div class="room-details">
+                    <h2>Executive Suites</h2>
+                    <p>Our Executive Suites offer a luxurious home away from home with separate living and sleeping areas. Perfect for longer stays or those who desire additional space and premium amenities.</p>
+                    <ul class="amenities-list">
+                        <li><i class="fas fa-bed"></i> King-sized bed</li>
+                        <li><i class="fas fa-couch"></i> Separate living room</li>
+                        <li><i class="fas fa-wifi"></i> High-speed WiFi</li>
+                        <li><i class="fas fa-tv"></i> Two 55" Smart TVs</li>
+                        <li><i class="fas fa-cocktail"></i> Mini bar</li>
+                        <li><i class="fas fa-bath"></i> Luxury bathroom with jacuzzi</li>
+                        <li><i class="fas fa-concierge-bell"></i> Executive lounge access</li>
+                    </ul>
+                    <div class="room-specs">
+                        <span><i class="fas fa-ruler-combined"></i> 70 m²</span>
+                        <span><i class="fas fa-user"></i> 2-3 Guests</span>
+                        <span><i class="fas fa-mountain"></i> Premium view</span>
+                    </div>
+                    <p class="price">From $349/night</p>
+                    <a href="booking.html?room=executive" class="cta-button">Book This Suite</a>
+                </div>
+                <div class="room-gallery">
+                    <div class="main-image">
+                        <img src="https://avatars.mds.yandex.net/i?id=b9faae86c86aae59c9cdb98c36f33209d4d20c0a-9842590-images-thumbs&n=13" alt="Executive Suite">
+                    </div>
+                    <div class="thumbnail-images">
+                        <img src="/placeholder.svg?height=100&width=150" alt="Executive Suite Living Room" class="thumbnail">
+                        <img src="/placeholder.svg?height=100&width=150" alt="Executive Suite Bathroom" class="thumbnail">
+                        <img src="/placeholder.svg?height=100&width=150" alt="Executive Suite View" class="thumbnail">
+                    </div>
+                </div>
+            </div>
+
+            <div class="room-type" id="presidential">
+                <div class="room-gallery">
+                    <div class="main-image">
+                        <img src="https://avatars.mds.yandex.net/i?id=b9faae86c86aae59c9cdb98c36f33209d4d20c0a-9842590-images-thumbs&n=13" alt="Presidential Suite">
+                    </div>
+                    <div class="thumbnail-images">
+                        <img src="/placeholder.svg?height=100&width=150" alt="Presidential Suite Living Room" class="thumbnail">
+                        <img src="/placeholder.svg?height=100&width=150" alt="Presidential Suite Dining Area" class="thumbnail">
+                        <img src="/placeholder.svg?height=100&width=150" alt="Presidential Suite Bathroom" class="thumbnail">
+                    </div>
+                </div>
+                <div class="room-details">
+                    <h2>Presidential Suite</h2>
+                    <p>The epitome of luxury, our Presidential Suite offers unparalleled elegance and comfort. With expansive living spaces, premium amenities, and personalized service, it's the ultimate luxury experience.</p>
+                    <ul class="amenities-list">
+                        <li><i class="fas fa-bed"></i> King-sized bed with premium linens</li>
+                        <li><i class="fas fa-couch"></i> Spacious living and dining areas</li>
+                        <li><i class="fas fa-utensils"></i> Full kitchenette</li>
+                        <li><i class="fas fa-wifi"></i> High-speed WiFi</li>
+                        <li><i class="fas fa-tv"></i> Multiple 65" Smart TVs</li>
+                        <li><i class="fas fa-bath"></i> Luxury bathroom with jacuzzi and steam shower</li>
+                        <li><i class="fas fa-concierge-bell"></i> 24/7 butler service</li>
+                        <li><i class="fas fa-glass-cheers"></i> Complimentary champagne</li>
+                    </ul>
+                    <div class="room-specs">
+                        <span><i class="fas fa-ruler-combined"></i> 120 m²</span>
+                        <span><i class="fas fa-user"></i> 2-4 Guests</span>
+                        <span><i class="fas fa-mountain"></i> Panoramic view</span>
+                    </div>
+                    <p class="price">From $599/night</p>
+                    <a href="booking.html?room=presidential" class="cta-button">Book This Suite</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="room-policies">
+        <div class="container">
+            <h2>Room Policies</h2>
+            <div class="policies-grid">
+                <div class="policy">
+                    <i class="fas fa-clock"></i>
+                    <h3>Check-in & Check-out</h3>
+                    <p>Check-in: 3:00 PM<br>Check-out: 12:00 PM<br>Early check-in and late check-out available upon request (fees may apply)</p>
+                </div>
+                <div class="policy">
+                    <i class="fas fa-smoking-ban"></i>
+                    <h3>Smoking Policy</h3>
+                    <p>All rooms are non-smoking. Designated smoking areas are available on the property.</p>
+                </div>
+                <div class="policy">
+                    <i class="fas fa-paw"></i>
+                    <h3>Pet Policy</h3>
+                    <p>Select rooms are pet-friendly. Additional fees and restrictions apply. Please contact us for details.</p>
+                </div>
+                <div class="policy">
+                    <i class="fas fa-child"></i>
+                    <h3>Children</h3>
+                    <p>Children of all ages are welcome. Cribs and extra beds are available upon request.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section" style="background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://avatars.mds.yandex.net/i?id=55b11f53a025e3f9f9147f5cc349babc888ebead-10618387-images-thumbs&n=13') no-repeat center center / cover;">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Experience Luxury?</h2>
+                <p>Book your stay today and enjoy our special offers and packages.</p>
+                <a href="booking.html" class="cta-button">Book Now</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Luxury Haven Hotel</h3>
+                    <p>123 Paradise Boulevard<br>Beachside City, BC 12345<br>Country</p>
+                    <p>Phone: +1 (555) 123-4567<br>Email: info@luxuryhaven.com</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="rooms.html">Rooms & Suites</a></li>
+                        <li><a href="amenities.html">Amenities</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="booking.html">Book Now</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect With Us</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                    <div class="newsletter">
+                        <h4>Subscribe to our newsletter</h4>
+                        <form>
+                            <input type="email" placeholder="Your email address">
+                            <button type="submit">Subscribe</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Luxury Haven Hotel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Stay - Luxury Haven Hotel</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <h1>Luxury Haven</h1>
+            </div>
+            <nav>
+                <div class="menu-icon">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="rooms.html">Rooms & Suites</a></li>
+                    <li><a href="amenities.html">Amenities</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="booking.html" class="active booking-btn">Book Now</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-banner" style="background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://avatars.mds.yandex.net/i?id=b9faae86c86aae59c9cdb98c36f33209d4d20c0a-9842590-images-thumbs&n=13') no-repeat center center / cover;">
+        <div class="banner-content">
+            <h1>Book Your Stay</h1>
+            <p>Reserve your luxury experience with us</p>
+        </div>
+    </section>
+
+    <section class="booking-intro">
+        <div class="container">
+            <p class="intro-text">Experience the epitome of luxury and comfort at Luxury Haven Hotel. Our online booking system allows you to easily reserve your preferred accommodation, check availability, and secure special rates. For group bookings or special requests, please contact our reservations team directly.</p>
+        </div>
+    </section>
+
+    <section class="booking-form-section">
+        <div class="container">
+            <div class="booking-grid">
+                <div class="form-container">
+                    <h2>Reservation Details</h2>
+                    <form id="bookingForm" class="booking-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="check-in">Check-in Date</label>
+                                <input type="date" id="check-in" name="check-in" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="check-out">Check-out Date</label>
+                                <input type="date" id="check-out" name="check-out" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="adults">Adults</label>
+                                <select id="adults" name="adults" required>
+                                    <option value="1">1</option>
+                                    <option value="2" selected>2</option>
+                                    <option value="3">3</option>
+                                    <option value="4">4</option>
+                                    <option value="5">5+</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="children">Children</label>
+                                <select id="children" name="children">
+                                    <option value="0" selected>0</option>
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                    <option value="4">4+</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="room-type">Room Type</label>
+                            <select id="room-type" name="room-type" required>
+                                <option value="" disabled selected>Select a room type</option>
+                                <option value="standard">Standard Room</option>
+                                <option value="deluxe">Deluxe Room</option>
+                                <option value="executive">Executive Suite</option>
+                                <option value="presidential">Presidential Suite</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="special-requests">Special Requests</label>
+                            <textarea id="special-requests" name="special-requests" rows="3"></textarea>
+                        </div>
+                        <h3>Guest Information</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="first-name">First Name</label>
+                                <input type="text" id="first-name" name="first-name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="last-name">Last Name</label>
+                                <input type="text" id="last-name" name="last-name" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="address">Address</label>
+                            <input type="text" id="address" name="address" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="city">City</label>
+                                <input type="text" id="city" name="city" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="zip">Postal/Zip Code</label>
+                                <input type="text" id="zip" name="zip" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="country">Country</label>
+                            <select id="country" name="country" required>
+                                <option value="" disabled selected>Select your country</option>
+                                <option value="us">United States</option>
+                                <option value="ca">Canada</option>
+                                <option value="uk">United Kingdom</option>
+                                <option value="au">Australia</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <h3>Payment Information</h3>
+                        <p class="payment-note">To secure your reservation, we require a valid credit card. Your card will not be charged until check-in unless specified otherwise.</p>
+                        <div class="form-group">
+                            <label for="card-type">Card Type</label>
+                            <select id="card-type" name="card-type" required>
+                                <option value="" disabled selected>Select card type</option>
+                                <option value="visa">Visa</option>
+                                <option value="mastercard">MasterCard</option>
+                                <option value="amex">American Express</option>
+                                <option value="discover">Discover</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="card-number">Card Number</label>
+                            <input type="text" id="card-number" name="card-number" placeholder="XXXX XXXX XXXX XXXX" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="expiry-date">Expiry Date</label>
+                                <input type="text" id="expiry-date" name="expiry-date" placeholder="MM/YY" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="cvv">CVV</label>
+                                <input type="text" id="cvv" name="cvv" placeholder="XXX" required>
+                            </div>
+                        </div>
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="terms" name="terms" required>
+                            <label for="terms">I agree to the <a href="#">terms and conditions</a> and <a href="#">cancellation policy</a></label>
+                        </div>
+                        <button type="submit" class="submit-btn">Confirm Reservation</button>
+                    </form>
+                    <div id="bookingSuccess" class="form-success">
+                        <i class="fas fa-check-circle"></i>
+                        <h3>Booking Confirmed!</h3>
+                        <p>Thank you for choosing Luxury Haven Hotel. Your reservation has been received and a confirmation email has been sent to your email address.</p>
+                        <p>Reservation Number: <span id="reservationNumber">LH12345</span></p>
+                    </div>
+                </div>
+                <div class="booking-sidebar">
+                    <div class="booking-summary">
+                        <h3>Booking Summary</h3>
+                        <div id="summary-content">
+                            <p>Please select your dates and room type to see the booking summary.</p>
+                        </div>
+                    </div>
+                    <div class="special-offers">
+                        <h3>Special Offers</h3>
+                        <div class="offer">
+                            <h4>Early Bird Discount</h4>
+                            <p>Book 30 days in advance and save 15% on your stay.</p>
+                            <span class="promo-code">Promo Code: EARLY15</span>
+                        </div>
+                        <div class="offer">
+                            <h4>Extended Stay</h4>
+                            <p>Stay 5 nights or more and receive a 20% discount.</p>
+                            <span class="promo-code">Promo Code: STAY20</span>
+                        </div>
+                        <div class="offer">
+                            <h4>Honeymoon Package</h4>
+                            <p>Includes romantic dinner, spa treatment, and room upgrade.</p>
+                            <span class="promo-code">Promo Code: HONEY</span>
+                        </div>
+                    </div>
+                    <div class="booking-help">
+                        <h3>Need Assistance?</h3>
+                        <p>Our reservations team is available to help you with your booking.</p>
+                        <div class="help-contact">
+                            <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                            <p><i class="fas fa-envelope"></i> reservations@luxuryhaven.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="booking-policies">
+        <div class="container">
+            <h2>Booking Policies</h2>
+            <div class="policies-grid">
+                <div class="policy">
+                    <i class="fas fa-calendar-alt"></i>
+                    <h3>Cancellation Policy</h3>
+                    <p>Free cancellation up to 48 hours before check-in. Cancellations made within 48 hours of check-in are subject to a one-night charge.</p>
+                </div>
+                <div class="policy">
+                    <i class="fas fa-credit-card"></i>
+                    <h3>Payment Policy</h3>
+                    <p>A valid credit card is required to secure your reservation. Full payment is due at check-in unless otherwise specified.</p>
+                </div>
+                <div class="policy">
+                    <i class="fas fa-user-friends"></i>
+                    <h3>Group Bookings</h3>
+                    <p>Special rates and terms apply for bookings of 5 or more rooms. Please contact our group reservations team.</p>
+                </div>
+                <div class="policy">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Guarantee</h3>
+                    <p>We guarantee the best rates when you book directly through our website. Found a better rate? We'll match it and give you an additional 10% off.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Luxury Haven Hotel</h3>
+                    <p>123 Paradise Boulevard<br>Beachside City, BC 12345<br>Country</p>
+                    <p>Phone: +1 (555) 123-4567<br>Email: info@luxuryhaven.com</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="rooms.html">Rooms & Suites</a></li>
+                        <li><a href="amenities.html">Amenities</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="booking.html">Book Now</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect With Us</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                    <div class="newsletter">
+                        <h4>Subscribe to our newsletter</h4>
+                        <form>
+                            <input type="email" placeholder="Your email address">
+                            <button type="submit">Subscribe</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Luxury Haven Hotel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

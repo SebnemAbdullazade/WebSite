@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Luxury Haven Hotel</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <h1>Luxury Haven</h1>
+            </div>
+            <nav>
+                <div class="menu-icon">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="rooms.html">Rooms & Suites</a></li>
+                    <li><a href="amenities.html">Amenities</a></li>
+                    <li><a href="gallery.html" class="active">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="booking.html" class="booking-btn">Book Now</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-banner" style="background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://avatars.mds.yandex.net/i?id=55b11f53a025e3f9f9147f5cc349babc888ebead-10618387-images-thumbs&n=13') no-repeat center center / cover;">
+        <div class="banner-content">
+            <h1>Photo Gallery</h1>
+            <p>Explore the beauty and elegance of Luxury Haven Hotel</p>
+        </div>
+    </section>
+
+    <section class="gallery-intro">
+        <div class="container">
+            <p class="intro-text">Browse through our collection of images showcasing the luxurious accommodations, world-class amenities, and breathtaking views that await you at Luxury Haven Hotel. Each photograph captures the essence of our commitment to excellence and the unforgettable experiences we offer.</p>
+        </div>
+    </section>
+
+    <section class="gallery-filter">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="rooms">Rooms & Suites</button>
+                <button class="filter-btn" data-filter="dining">Dining</button>
+                <button class="filter-btn" data-filter="amenities">Amenities</button>
+                <button class="filter-btn" data-filter="exterior">Exterior & Views</button>
+                <button class="filter-btn" data-filter="events">Events</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery-grid">
+        <div class="container">
+            <div class="gallery-container">
+                <div class="gallery-item" data-category="exterior">
+                    <img src="https://avatars.mds.yandex.net/i?id=55b11f53a025e3f9f9147f5cc349babc888ebead-10618387-images-thumbs&n=13" alt="Hotel Exterior">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h3>Hotel Exterior</h3>
+                            <p>Front view of Luxury Haven Hotel</p>
+                            <button class="view-full"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="rooms">
+                    <img src="https://avatars.mds.yandex.net/i?id=b9faae86c86aae59c9cdb98c36f33209d4d20c0a-9842590-images-thumbs&n=13" alt="Deluxe Room">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h3>Deluxe Room</h3>
+                            <p>Spacious accommodation with modern amenities</p>
+                            <button class="view-full"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="dining">
+                    <img src="https://avatars.mds.yandex.net/i?id=3770160ff6950f40d38d097f90d7ae775c9cb7d4-12685009-images-thumbs&n=13" alt="The Grand Restaurant">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h3>The Grand Restaurant</h3>
+                            <p>Fine dining experience with exquisite cuisine</p>
+                            <button class="view-full"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="amenities">
+                    <img src="/placeholder.svg?height=300&width=400" alt="Swimming Pool">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h3>Infinity Pool</h3>
+                            <p>Outdoor swimming pool with panoramic views</p>
+                            <button class="view-full"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="rooms">
+                    <img src="/placeholder.svg?height=300&width=400" alt="Presidential Suite">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h3>Presidential Suite</h3>
+                            <p>The epitome of luxury and comfort</p>
+                            <button class="view-full"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="exterior">
+                    <img src="/placeholder.svg?height=300&width=400" alt="Hotel Gardens">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h3>Hotel Gardens</h3>
+                            <p>Lush landscaped gardens surrounding the property</p>
+                            <button class="view-full"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="amenities">
+                    <img src="/placeholder.svg?height=300&width=400" alt="Spa Treatment Room">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h3>Serenity Spa</h3>
+                            <p>Relaxing treatment room for rejuvenating experiences</p>
+                            <button class="view-full"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="dining">
+                    <img src="/placeholder.svg?height=300&width=400" alt="Azure Lounge">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h3>Azure Lounge</h3>
+                            <p>Sophisticated bar serving premium cocktails</p>
+                            <button class="view-full"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="events">
+                    <img src="/placeholder.svg?height=300&width=400" alt="Grand Ballroom">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h3>Grand Ballroom</h3>
+                            <p>Elegant venue for weddings and special events</p>
+                            <button class="view-full"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="rooms">
+                    <img src="/placeholder.svg?height=300&width=400" alt="Executive Suite Living Room">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h3>Executive Suite</h3>
+                            <p>Spacious living area with premium furnishings</p>
+                            <button class="view-full"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="amenities">
+                    <img src="/placeholder.svg?height=300&width=400" alt="Fitness Center">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h3>Fitness Center</h3>
+                            <p>State-of-the-art equipment for your workout needs</p>
+                            <button class="view-full"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="exterior">
+                    <img src="/placeholder.svg?height=300&width=400" alt="Hotel at Night">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h3>Evening Ambiance</h3>
+                            <p>The hotel illuminated beautifully at night</p>
+                            <button class="view-full"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="dining">
+                    <img src="/placeholder.svg?height=300&width=400" alt="Private Dining">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h3>Private Dining</h3>
+                            <p>Intimate setting for special occasions</p>
+                            <button class="view-full"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="events">
+                    <img src="/placeholder.svg?height=300&width=400" alt="Conference Room">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h3>Conference Facilities</h3>
+                            <p>Professional setting for business meetings</p>
+                            <button class="view-full"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="rooms">
+                    <img src="/placeholder.svg?height=300&width=400" alt="Luxury Bathroom">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h3>Luxury Bathroom</h3>
+                            <p>Elegant bathroom with premium fixtures</p>
+                            <button class="view-full"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="exterior">
+                    <img src="/placeholder.svg?height=300&width=400" alt="Aerial View">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h3>Aerial View</h3>
+                            <p>Bird's eye view of the hotel and surroundings</p>
+                            <button class="view-full"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="amenities">
+                    <img src="/placeholder.svg?height=300&width=400" alt="Tennis Court">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h3>Tennis Courts</h3>
+                            <p>Professional-grade courts for sports enthusiasts</p>
+                            <button class="view-full"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="events">
+                    <img src="/placeholder.svg?height=300&width=400" alt="Wedding Setup">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h3>Wedding Venue</h3>
+                            <p>Romantic setting for your special day</p>
+                            <button class="view-full"><i class="fas fa-search-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <span class="close-lightbox">&times;</span>
+            <img src="/placeholder.svg" alt="" id="lightbox-img">
+            <div class="lightbox-caption">
+                <h3 id="lightbox-title"></h3>
+                <p id="lightbox-desc"></p>
+            </div>
+            <button class="lightbox-nav prev"><i class="fas fa-chevron-left"></i></button>
+            <button class="lightbox-nav next"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </div>
+
+    <section class="cta-section" style="background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://avatars.mds.yandex.net/i?id=55b11f53a025e3f9f9147f5cc349babc888ebead-10618387-images-thumbs&n=13') no-repeat center center / cover;">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Experience the Luxury</h2>
+                <p>Book your stay today and create your own memories at Luxury Haven.</p>
+                <a href="booking.html" class="cta-button">Book Now</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Luxury Haven Hotel</h3>
+                    <p>123 Paradise Boulevard<br>Beachside City, BC 12345<br>Country</p>
+                    <p>Phone: +1 (555) 123-4567<br>Email: info@luxuryhaven.com</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="rooms.html">Rooms & Suites</a></li>
+                        <li><a href="amenities.html">Amenities</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="booking.html">Book Now</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect With Us</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                    <div class="newsletter">
+                        <h4>Subscribe to our newsletter</h4>
+                        <form>
+                            <input type="email" placeholder="Your email address">
+                            <button type="submit">Subscribe</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Luxury Haven Hotel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
